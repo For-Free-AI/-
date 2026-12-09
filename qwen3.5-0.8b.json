@@ -1,17 +1,38 @@
-[
-  {
-    "id": "qwen3.5-0.8b-q4_k_m",
-    "object": "model",
-    "name": "Qwen3.5-0.8B (Q4_K_M)",
-    "version": "1.0.0",
-    "description": "Qwen3.5-0.8B GGUF 量化版本，适合轻量级本地部署",
-    "publisher": "Qwen",
-    "license": "Apache License 2.0",
-    "type": "llm",
-    "model_format": "gguf",
-    "size": 500000000,
-    "quantization": "Q4_K_M",
-    "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_K_M.gguf",
-    "ctx_len": 8192
-  }
-]
+{
+  "version": "1.0",
+  "models": [
+    {
+      "id": "qwen3.5-0.8b-q4_k_m",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Qwen",
+      "name": "Qwen3.5-0.8B (Q4_K_M)",
+      "version": "1.0.0",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "description": "Qwen3.5-0.8B GGUF 量化版，适合轻量级本地部署。",
+      "settings": {
+        "ctx_len": 8192,
+        "ngl": 99,
+        "embedding": false
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "max_tokens": 2048,
+        "stream": true
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_K_M.gguf",
+          "path": "Qwen3.5-0.8B-Q4_K_M.gguf"
+        }
+      ],
+      "metadata": {
+        "size": 500000000,
+        "quantization": "Q4_K_M",
+        "author": "Alibaba Qwen"
+      }
+    }
+  ]
+}
